@@ -4,349 +4,122 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Famy Rentals</title>
-
 <style>
-body{
-margin:0;
-font-family:Arial,sans-serif;
-background:#f4f4f4;
-color:#222;
-}
-
-header{
-background:#0d47a1;
-color:white;
-padding:20px;
-text-align:center;
-}
-
-header h1{
-margin:0;
-font-size:36px;
-}
-
-header p{
-font-size:18px;
-}
-
-.hero{
-padding:40px 20px;
-text-align:center;
-background:white;
-}
-
-.hero h2{
-font-size:32px;
-margin-bottom:10px;
-}
-
-.hero p{
-font-size:18px;
-color:#555;
-}
-
-.button{
-display:inline-block;
-margin:10px;
-padding:14px 28px;
-background:#0d47a1;
-color:white;
-text-decoration:none;
-border-radius:8px;
-font-weight:bold;
-}
-
-.button:hover{
-background:#1565c0;
-}
-
-.section{
-padding:40px 20px;
-max-width:1000px;
-margin:auto;
-}
-
-.card{
-background:white;
-border-radius:10px;
-padding:20px;
-margin-bottom:20px;
-box-shadow:0 2px 8px rgba(0,0,0,.15);
-}
-.card img{
-    width:100%;
-    height:clamp(240px, 52vw, 520px);
-    object-fit:contain;
-    background:#f4f4f4;
-    border-radius:8px;
-    display:block;
-}
-.price{
-font-size:26px;
-color:#0d47a1;
-font-weight:bold;
-}
-
-footer{
-background:#111;
-color:white;
-text-align:center;
-padding:20px;
-}
-.booking-section {
-    max-width: 600px;
-    margin: 40px auto;
-    padding: 25px;
-    background: white;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-}
-
-.booking-section h2 {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-.booking-section label {
-    display: block;
-    margin-top: 15px;
-    margin-bottom: 5px;
-    font-weight: bold;
-}
-
-.booking-section input,
-.booking-section select {
-    width: 100%;
-    padding: 12px;
-    font-size: 16px;
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-    box-sizing: border-box;
-}
-
-.reserve-button {
-    width: 100%;
-    margin-top: 22px;
-    padding: 14px;
-    font-size: 18px;
-    font-weight: bold;
-    background: #198754;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-}
-
-.reserve-button:hover {
-    background: #146c43;
-}
-    .booking {
-  max-width: 700px;
-  margin: 50px auto;
-  padding: 25px;
-  background: white;
-  border-radius: 15px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.12);
-}
-
-.booking h2 {
-  text-align: center;
-  margin-bottom: 20px;
-  color: #0d47a1;
-}
-
-.booking form {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.booking input,
-.booking select,
-.booking textarea {
-  width: 100%;
-  box-sizing: border-box;
-  padding: 13px;
-  border: 1px solid #bbb;
-  border-radius: 8px;
-  font-size: 16px;
-}
-
-.booking label {
-  font-weight: bold;
-  margin-top: 5px;
-}
-
-.booking textarea {
-  min-height: 100px;
-  resize: vertical;
-}
-
-.booking button {
-  margin-top: 10px;
-  padding: 14px;
-  background: #0d47a1;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  font-size: 18px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.booking button:hover {
-  background: #08306b;
-}
-    </style>
+body{margin:0;font-family:Arial,sans-serif;background:#f4f4f4;color:#222;}
+header{background:#0d47a1;color:white;padding:20px;text-align:center;}
+header h1{margin:0;font-size:36px;}
+header p{font-size:18px;}
+.hero{padding:40px 20px;text-align:center;background:white;}
+.hero h2{font-size:32px;margin-bottom:10px;}
+.hero p{font-size:18px;color:#555;}
+.button{display:inline-block;margin:10px;padding:14px 28px;background:#0d47a1;color:white;text-decoration:none;border-radius:8px;font-weight:bold;}
+.button:hover{background:#1565c0;}
+.section{padding:40px 20px;max-width:1000px;margin:auto;}
+.card{background:white;border-radius:10px;padding:20px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,.15);}
+.card img{width:100%;height:clamp(240px,52vw,520px);object-fit:contain;background:#f4f4f4;border-radius:8px;display:block;}
+.price{font-size:26px;color:#0d47a1;font-weight:bold;}
+footer{background:#111;color:white;text-align:center;padding:20px;}
+.booking-section{max-width:600px;margin:40px auto;padding:25px;background:white;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,.15);}
+.booking-section h2{text-align:center;margin-bottom:20px;}
+.booking-section label{display:block;margin-top:15px;margin-bottom:5px;font-weight:bold;}
+.booking-section input,.booking-section select{width:100%;padding:12px;font-size:16px;border:1px solid #ccc;border-radius:8px;box-sizing:border-box;}
+.reserve-button{width:100%;margin-top:22px;padding:14px;font-size:18px;font-weight:bold;background:#198754;color:white;border:none;border-radius:8px;cursor:pointer;}
+.reserve-button:hover{background:#146c43;}
+.booking{max-width:700px;margin:50px auto;padding:25px;background:white;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,.12);}
+.booking h2{text-align:center;margin-bottom:20px;color:#0d47a1;}
+.booking form{display:flex;flex-direction:column;gap:12px;}
+.booking input,.booking select,.booking textarea{width:100%;box-sizing:border-box;padding:13px;border:1px solid #bbb;border-radius:8px;font-size:16px;}
+.booking label{font-weight:bold;margin-top:5px;}
+.booking textarea{min-height:100px;resize:vertical;}
+.booking button{margin-top:10px;padding:14px;background:#0d47a1;color:white;border:none;border-radius:8px;font-size:18px;font-weight:bold;cursor:pointer;}
+.booking button:hover{background:#08306b;}
+</style>
 </head>
-
 <body>
-
-
-
-  
-
-
-
 <header>
 <h1>Famy Rentals</h1>
 <p>Car • Trailer • Tow Dolly</p>
 </header>
-
 <section class="hero">
-
 <h2>Reliable Rentals in South Carolina</h2>
-
 <p>Clean equipment. Affordable prices.</p>
-
-
 <a class="button" href="tel:8649216625">📞 Call Now</a>
-
-<a class="button" href="sms:8649216625">
-Reserve by Text
-</a>
-
+<a class="button" href="sms:8649216625">Reserve by Text</a>
 </section>
-
 <section class="section">
-
-
-
 <div class="card">
-    <img src="tow-dolly-1-sunset.webp" alt="Tow Dolly #1">
-    <h2>Tow Dolly #1</h2>
-    <p>Easy vehicle transport.</p>
-    <p class="price">$50 / Day</p>
+<img src="tow-dolly-1-sunset.webp" alt="Tow Dolly #1">
+<h2>Tow Dolly #1</h2>
+<p>Easy vehicle transport.</p>
+<p class="price">$50 / Day</p>
 </div>
-
 <div class="card">
-    <img src="tow-dolly-2-golden-hour.webp" alt="Tow Dolly #2">
-    <h2>Tow Dolly #2</h2>
-    <p>Reliable tow dolly for safe vehicle transport.</p>
-    <p class="price">$50 / Day</p>
+<img src="tow-dolly-2-golden-hour.webp" alt="Tow Dolly #2">
+<h2>Tow Dolly #2</h2>
+<p>Reliable tow dolly for safe vehicle transport.</p>
+<p class="price">$50 / Day</p>
 </div>
-
 <div class="card">
-    <img class="rental-photo" src="jeep-cherokee-golden-hour.webp" alt="Red 2016 Jeep Cherokee" loading="lazy">
-    <h2>2016 Jeep Cherokee</h2>
-    <p>150 miles included per rental day.</p>
-    <p>Additional mileage: $0.40 per mile.</p>
-    <p>Refundable security deposit: $200.</p>
-    <p class="price">$40 / Day</p>
+<img class="rental-photo" src="jeep-cherokee-golden-hour.webp" alt="Red 2016 Jeep Cherokee" loading="lazy">
+<h2>2016 Jeep Cherokee</h2>
+<p>150 miles included per rental day.</p>
+<p>Additional mileage: $0.40 per mile.</p>
+<p>Refundable security deposit: $200.</p>
+<p class="price">$40 / Day</p>
 </div>
-
 <div class="card">
-    <img src="ford-f250-2018-sunset.webp" alt="White 2018 Ford F-250, front view" loading="lazy">
-    <h2>2018 Ford F-250</h2>
-    <p>Additional mileage: $0.40 per mile.</p>
-    <p>Refundable security deposit: $200.</p>
-    <p class="price">$78 / Day</p>
+<img src="ford-f250-2018-sunset.webp" alt="White 2018 Ford F-250, front view" loading="lazy">
+<h2>2018 Ford F-250</h2>
+<p>Additional mileage: $0.40 per mile.</p>
+<p>Refundable security deposit: $200.</p>
+<p class="price">$78 / Day</p>
 </div>
-
 <div class="card">
-    <img src="flatbed-golden-hour.webp" alt="Flatbed Trailer">
-    <h2>Flatbed Trailer</h2>
-    <p>Heavy-duty trailer for rent.</p>
-    <p class="price">$100 / Day</p>
+<img src="flatbed-golden-hour.webp" alt="Flatbed Trailer">
+<h2>Flatbed Trailer</h2>
+<p>Heavy-duty trailer for rent.</p>
+<p class="price">$100 / Day</p>
 </div>
-
 <div class="card">
-    <img class="rental-photo" src="dump-trailer-golden-hour.webp" alt="Front view of the black dump trailer" loading="lazy">
-    <h2>Dump Trailer</h2>
-    <p>Perfect for hauling debris, dirt, and landscaping materials. Includes a tarp to cover your load.</p>
-    <p class="price">$100 / Day</p>
+<img class="rental-photo" src="dump-trailer-famy-7x14.webp" alt="Black 7x14 ft dump trailer with tarp" loading="lazy">
+<h2>7×14 Dump Trailer</h2>
+<p>Dimensions: 7 × 14 ft. Perfect for hauling debris, dirt, and landscaping materials. Includes a tarp to cover your load.</p>
+<p class="price">$100 / Day</p>
 </div>
-
 </section>
-
-
-
 <section id="booking" class="booking">
-  <h2>Reserve Your Rental</h2>
-  <p>To check availability, send us the rental you want and your preferred pickup and return dates and times.</p>
-  <div style="text-align:center;">
-    <a class="button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=famy25p%40gmail.com&amp;su=Rental%20Request" target="_blank" rel="noopener noreferrer">Email via Gmail</a>
-    <a class="button" href="sms:+18649216625">Send a Text</a>
-  </div>
-  <p>Wait for us to confirm availability before sending your deposit.</p>
+<h2>Reserve Your Rental</h2>
+<p>To check availability, send us the rental you want and your preferred pickup and return dates and times.</p>
+<div style="text-align:center;">
+<a class="button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=famy25p%40gmail.com&amp;su=Rental%20Request" target="_blank" rel="noopener noreferrer">Email via Gmail</a>
+<a class="button" href="sms:+18649216625">Send a Text</a>
+</div>
+<p>Wait for us to confirm availability before sending your deposit.</p>
 <div style="background:#f8f9fa;border:1px solid #ddd;padding:15px;border-radius:10px;margin:15px 0;text-align:center;">
-  <h3>Reservation Deposit</h3>
-
-  <p><strong>$20 deposit is required to confirm your reservation.</strong></p>
-
-  
-
-  <p><strong>Zelle: 503-602-2637</strong></p>
-
-  <p>Please include your full name and selected rental in the payment note.</p>
-
-  <p><strong>Your reservation is confirmed only after the $20 deposit is received.</strong></p>
-
-  <p>The remaining balance must be paid in cash at pickup.</p>
+<h3>Reservation Deposit</h3>
+<p><strong>$20 deposit is required to confirm your reservation.</strong></p>
+<p><strong>Zelle: 503-602-2637</strong></p>
+<p>Please include your full name and selected rental in the payment note.</p>
+<p><strong>Your reservation is confirmed only after the $20 deposit is received.</strong></p>
+<p>The remaining balance must be paid in cash at pickup.</p>
 </div>
 </section>
 <div style="text-align:center;margin-top:25px;">
-  <h2>Contact Famy Rentals</h2>
-
-  <p>
-    📍
-    <a href="https://maps.google.com/?q=639+Autumn+Breeze+Walk+Inman+SC+29349"
-       target="_blank">
-      639 Autumn Breeze Walk, Inman, SC 29349
-    </a>
-  </p>
-
-  <p>
-    📞 Phone:
-    <a href="tel:+18649216625">(864) 921-6625</a>
-  </p>
-
-  <p>
-    📧 Email:
-    <a href="mailto:famy25p@gmail.com">famy25p@gmail.com</a>
-  </p>
-
-  <p>💵 Zelle Deposit: 503-602-2637</p>
+<h2>Contact Famy Rentals</h2>
+<p>📍 <a href="https://maps.google.com/?q=639+Autumn+Breeze+Walk+Inman+SC+29349" target="_blank">639 Autumn Breeze Walk, Inman, SC 29349</a></p>
+<p>📞 Phone: <a href="tel:+18649216625">(864) 921-6625</a></p>
+<p>📧 Email: <a href="mailto:famy25p@gmail.com">famy25p@gmail.com</a></p>
+<p>💵 Zelle Deposit: 503-602-2637</p>
 <h3>Refundable Security Deposit</h3>
-
 <p>A refundable security deposit is required at pickup:</p>
-
 <ul>
-  <li><strong>Tow Dolly</strong> – $50</li>
-  <li><strong>Trailer</strong> – $100</li>
-  <li><strong>2016 Jeep Cherokee</strong> – $200</li>
-  <li><strong>2018 Ford F-250</strong> – $200</li>
-
+<li><strong>Tow Dolly</strong> – $50</li>
+<li><strong>Trailer</strong> – $100</li>
+<li><strong>2016 Jeep Cherokee</strong> – $200</li>
+<li><strong>2018 Ford F-250</strong> – $200</li>
 </ul>
-
-<p>
-  The security deposit will be refunded after the rental vehicle or equipment
-  is returned, inspected, and found to be in the same condition, excluding
-  normal wear and tear.
-</p>
-  <p>© 2026 Famy Rentals</p>
+<p>The security deposit will be refunded after the rental vehicle or equipment is returned, inspected, and found to be in the same condition, excluding normal wear and tear.</p>
+<p>© 2026 Famy Rentals</p>
 </div>
-
-
 </body>
-</html>  
+</html>
